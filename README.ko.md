@@ -6,6 +6,8 @@
 
 [한국 App Store에서 Simply Finance 받기](https://apps.apple.com/kr/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_shortcuts_sms_kr&mt=8) · [공식 단축어 추가하기](https://www.icloud.com/shortcuts/befc8b3c25a1426da11161b12a4898c0)
 
+카드사 앱에만 알림이 오거나 현금으로 결제했다면 [아이폰 위젯에서 바로 지출을 기록하는 방법](quick-add-iphone.ko.md)을 참고하세요.
+
 ## Simply Finance에서 문자 규칙 만들기
 
 1. 아이폰에서 **설정 → 자동 거래**로 이동합니다. **은행 알림 붙여넣기**에 구매 승인 문자 한 건을 넣고 **메시지에서 규칙 만들기**를 누릅니다.
