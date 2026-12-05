@@ -1,6 +1,6 @@
 # Turn bank texts into expenses on iPhone
 
-[Deutsch](README.de.md) · [Español de México](README.es-MX.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [India · UPI bank SMS](bank-sms-india.md)
+[Deutsch](README.de.md) · [Español de México](README.es-MX.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [한국어](README.ko.md) · [India · UPI bank SMS](bank-sms-india.md)
 
 When your bank sends a purchase alert, an iPhone Shortcuts automation can pass the message to Simply Finance. A rule reads the amount and merchant and puts the expense in the account you choose. Simply Finance is free and works without a bank login.
 
