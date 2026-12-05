@@ -4,7 +4,7 @@
 
 When your bank sends a purchase alert, an iPhone Shortcuts automation can pass the message to Simply Finance. A rule reads the amount and merchant and puts the expense in the account you choose. Simply Finance is free and works without a bank login.
 
-[Get Simply Finance for iPhone](https://apps.apple.com/us/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_shortcuts_sms&mt=8) · [Add the official shortcut](https://www.icloud.com/shortcuts/befc8b3c25a1426da11161b12a4898c0) · [Watch the walkthrough](https://www.reddit.com/r/shortcuts/comments/1ydgbc5/turn_a_bank_text_into_an_expense_with_an_iphone/)
+[Get Simply Finance for iPhone](https://apps.apple.com/us/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_shortcuts_sms&mt=8) · [Add the official shortcut](https://www.icloud.com/shortcuts/befc8b3c25a1426da11161b12a4898c0)
 
 ## Make a rule in Simply Finance
 
@@ -12,7 +12,13 @@ When your bank sends a purchase alert, an iPhone Shortcuts automation can pass t
 2. Paste a purchase alert in **Paste a bank alert** and tap **Make Rule From Message**.
 3. Check the detected pattern, assign the account that was charged, and tap **Save**. Use one rule for each message format your bank sends.
 
-For a fictional message such as `Paid 45.67 to Corner Shop`, the pattern `Paid {amount} to {merchant}` captures the amount and store name. Use the wording from your own purchase alert when setting up your rule.
+| Example | What you enter or see |
+|---|---|
+| Fictional purchase text | `Paid 45.67 to Corner Shop` |
+| Rule template | `Paid {amount} to {merchant}` |
+| Expense saved | 45.67 at Corner Shop, in the account you chose |
+
+Use the wording from your own purchase alert. In Simply Finance 3.0 for iPhone, an amount that uses a comma as the decimal separator can be recorded incorrectly. Log those expenses manually.
 
 ## Create the Message automation
 

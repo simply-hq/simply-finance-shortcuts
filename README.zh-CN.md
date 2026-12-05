@@ -14,6 +14,8 @@
 
 比如虚构短信 `Paid 45.67 to Corner Shop`，可以用规则 `Paid {amount} to {merchant}` 提取金额和商户。配置时请使用银行短信里实际出现的固定文字。
 
+Simply Finance iPhone 版 3.0 可能会误读以逗号作为小数点的金额。如果银行短信采用这种格式，请手动记账。
+
 ## 在「快捷指令」里设置触发条件
 
 1. 用 iPhone 打开上方的 iCloud 链接，添加 **Add transaction**。

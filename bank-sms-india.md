@@ -12,6 +12,8 @@ Use this setup when your bank sends you an SMS after a UPI purchase. Apple Short
 
 For the fictional alert `Paid ₹240.00 to Corner Store via UPI`, use `Paid ₹{amount} to {merchant} via UPI`. The template reads **₹240.00** and **Corner Store**. Choose wording from your bank’s own purchase alerts when you set up your rule.
 
+Simply Finance 3.0 for iPhone can misread amounts that use a comma as the decimal separator. Log those expenses manually.
+
 ## Run it when the next matching message arrives
 
 1. On iPhone, open the iCloud link above and add **Add transaction**.

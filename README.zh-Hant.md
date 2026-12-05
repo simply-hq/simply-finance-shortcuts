@@ -14,6 +14,8 @@
 
 例如虛構訊息 `Paid 45.67 to Corner Shop`，可用規則 `Paid {amount} to {merchant}` 讀取金額和店家。設定時，請以銀行實際發送的訊息為準。
 
+Simply Finance iPhone 版 3.0 可能會誤讀以逗號作為小數點的金額。如果銀行簡訊採用這種格式，請手動記帳。
+
 ## 在「捷徑」設定自動化
 
 1. 用 iPhone 開啟上方的 iCloud 連結，加入 **Add transaction**。
