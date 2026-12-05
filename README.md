@@ -1,0 +1,24 @@
+# Turn bank texts into expenses on iPhone
+
+When your bank sends a purchase alert, an iPhone Shortcuts automation can pass the message to Simply Finance. A rule reads the amount and merchant and puts the expense in the account you choose. Simply Finance is free and works without a bank login.
+
+[Get Simply Finance for iPhone](https://apps.apple.com/us/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_shortcuts_sms&mt=8) · [Add the official shortcut](https://www.icloud.com/shortcuts/befc8b3c25a1426da11161b12a4898c0) · [Watch the walkthrough](https://www.reddit.com/r/shortcuts/comments/1ydgbc5/turn_a_bank_text_into_an_expense_with_an_iphone/)
+
+## Make a rule in Simply Finance
+
+1. Open **Settings → Auto Transactions** on your iPhone.
+2. Paste a purchase alert in **Paste a bank alert** and tap **Make Rule From Message**.
+3. Check the detected pattern, assign the account that was charged, and tap **Save**. Use one rule for each message format your bank sends.
+
+For a fictional message such as `Paid 45.67 to Corner Shop`, the pattern `Paid {amount} to {merchant}` captures the amount and store name. Use the wording from your own purchase alert when setting up your rule.
+
+## Create the Message automation
+
+1. On your iPhone, open the iCloud link above and add **Add transaction**.
+2. In Apple Shortcuts, open **Automation**, tap **+**, and choose **Message**.
+3. Under **Message Contains**, enter words that repeat in your bank’s purchase alerts. Choose the bank as **Sender** if it can be selected.
+4. Choose **Run Immediately**, then select **Add transaction**.
+
+After the next matching message, check the expense’s amount, category, and account. If it does not appear, open **Auto Transactions → Message Log**. An empty log points to the Shortcuts trigger. If the message is present, compare the result and wording with your saved rule. Supported alert formats vary by bank.
+
+I’m Jerico, the developer of Simply Finance. If a setup step is unclear, I’d like to hear where you got stuck. Use a fictional alert in any example you share. [Send feedback](https://simplyfinance.app/feedback) · [Simply Finance website](https://simplyfinance.app/) · [Apple’s guide to Message triggers](https://support.apple.com/guide/shortcuts/communication-triggers-apdd711f9dff/ios)
