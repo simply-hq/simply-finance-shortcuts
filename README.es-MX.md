@@ -4,6 +4,8 @@ Si tu banco te manda un SMS cuando haces una compra, puedes usar Atajos para que
 
 [Descargar Simply Finance en México](https://apps.apple.com/mx/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_shortcuts_sms_mx&mt=8) · [Agregar el atajo oficial](https://www.icloud.com/shortcuts/befc8b3c25a1426da11161b12a4898c0)
 
+Si pagas en efectivo o el aviso solo llega a la app de tu banco, puedes [anotar el gasto con el widget](quick-add-iphone.es.md).
+
 ## Crea la regla en Simply Finance
 
 1. Ve a **Configuración → Transacciones automáticas** y pulsa **Agregar regla**.

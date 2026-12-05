@@ -6,7 +6,7 @@ When your bank sends a purchase alert, an iPhone Shortcuts automation can pass t
 
 [Get Simply Finance for iPhone](https://apps.apple.com/us/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_shortcuts_sms&mt=8) · [Add the official shortcut](https://www.icloud.com/shortcuts/befc8b3c25a1426da11161b12a4898c0)
 
-For cash purchases or spending without a matching alert, [log an expense from your iPhone Lock Screen](quick-add-iphone.md) · [Panduan widget dalam Bahasa Indonesia](quick-add-iphone.id.md) · [Guide du widget en français](quick-add-iphone.fr.md) · [Guia do widget em português do Brasil](quick-add-iphone.pt-BR.md).
+For cash purchases or spending without a matching alert, [log an expense from your iPhone Lock Screen](quick-add-iphone.md) · [Panduan widget dalam Bahasa Indonesia](quick-add-iphone.id.md) · [Guide du widget en français](quick-add-iphone.fr.md) · [Guia do widget em português do Brasil](quick-add-iphone.pt-BR.md) · [Guía del widget en español](quick-add-iphone.es.md).
 
 ## Regional setup guides
 
