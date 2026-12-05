@@ -4,6 +4,10 @@
 
 Use the **Quick Actions** widget in Simply Finance to go straight to the expense form. Simply Finance is a free, private budget tracker with no ads. [Get Simply Finance in the Philippine App Store](https://apps.apple.com/ph/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_quickadd_ph&mt=8).
 
+<img src="media/quick-add-ph.gif" width="330" alt="Quick Add demo. Tap the plus widget, enter ₱100, choose Food, and see the saved expense.">
+
+*The recording uses the optional **Tap category to save** setting.*
+
 ## Add the Lock Screen widget
 
 1. Touch and hold the Lock Screen. Tap **Customize** and select **Lock Screen**.
