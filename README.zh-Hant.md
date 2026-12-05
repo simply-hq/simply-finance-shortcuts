@@ -6,6 +6,8 @@
 
 [台灣 App Store](https://apps.apple.com/tw/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_shortcuts_sms_tw&mt=8) · [香港 App Store](https://apps.apple.com/hk/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_shortcuts_sms_hk&mt=8) · [加入官方 iCloud 捷徑](https://www.icloud.com/shortcuts/befc8b3c25a1426da11161b12a4898c0)
 
+沒有收到消費簡訊或短訊時，也能[從 iPhone 鎖定畫面手動記帳](quick-add-iphone.zh-Hant.md)。
+
 ## 在 Simply Finance 建立規則
 
 1. 開啟 **Settings → Auto Transactions**。

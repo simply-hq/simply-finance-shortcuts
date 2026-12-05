@@ -6,6 +6,8 @@
 
 [中国大陆 App Store](https://apps.apple.com/cn/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_shortcuts_sms_cn&mt=8) · [添加官方 iCloud 快捷指令](https://www.icloud.com/shortcuts/befc8b3c25a1426da11161b12a4898c0)
 
+没有收到消费短信时，也可以[从 iPhone 锁定屏幕手动记账](quick-add-iphone.zh-CN.md)。
+
 ## 在 Simply Finance 里建立规则
 
 1. 打开 **Settings → Auto Transactions**。

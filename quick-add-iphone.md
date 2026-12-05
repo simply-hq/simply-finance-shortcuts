@@ -1,5 +1,7 @@
 # Log a ₱100 lunch from your iPhone Lock Screen
 
+[简体中文](quick-add-iphone.zh-CN.md) · [繁體中文](quick-add-iphone.zh-Hant.md)
+
 Use the **Quick Actions** widget in Simply Finance to go straight to the expense form. Simply Finance is a free, private budget tracker with no ads. [Get Simply Finance in the Philippine App Store](https://apps.apple.com/ph/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_quickadd_ph&mt=8).
 
 ## Add the Lock Screen widget
