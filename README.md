@@ -6,6 +6,8 @@ When your bank sends a purchase alert, an iPhone Shortcuts automation can pass t
 
 [Get Simply Finance for iPhone](https://apps.apple.com/us/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_shortcuts_sms&mt=8) · [Add the official shortcut](https://www.icloud.com/shortcuts/befc8b3c25a1426da11161b12a4898c0)
 
+For cash purchases or spending without a matching alert, [log an expense from your iPhone Lock Screen](quick-add-iphone.md).
+
 ## Regional setup guides
 
 - **Philippines** — [Watch a fictional ₱1,250.50 purchase get logged and follow the Taglish setup](bank-sms-philippines.md#halimbawa-ng-sms-na-na-log). [Get Simply Finance in the Philippine App Store](https://apps.apple.com/ph/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_shortcuts_readme_ph&mt=8)
