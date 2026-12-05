@@ -1,10 +1,15 @@
 # Turn bank texts into expenses on iPhone
 
-[Deutsch](README.de.md) · [Español de México](README.es-MX.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [India · UPI bank SMS](bank-sms-india.md) · [Philippines (PHP)](bank-sms-philippines.md)
+[Deutsch](README.de.md) · [Español de México](README.es-MX.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [한국어](README.ko.md) · [日本語](README.ja.md)
 
 When your bank sends a purchase alert, an iPhone Shortcuts automation can pass the message to Simply Finance. A rule reads the amount and merchant and puts the expense in the account you choose. Simply Finance is free and works without a bank login.
 
 [Get Simply Finance for iPhone](https://apps.apple.com/us/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_shortcuts_sms&mt=8) · [Add the official shortcut](https://www.icloud.com/shortcuts/befc8b3c25a1426da11161b12a4898c0)
+
+## Regional setup guides
+
+- **Philippines** — [Watch a fictional ₱1,250.50 purchase get logged and follow the Taglish setup](bank-sms-philippines.md#halimbawa-ng-sms-na-na-log). [Get Simply Finance in the Philippine App Store](https://apps.apple.com/ph/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_shortcuts_readme_ph&mt=8)
+- **India** — [Set up a matching UPI purchase SMS](bank-sms-india.md).
 
 ## Make a rule in Simply Finance
 
