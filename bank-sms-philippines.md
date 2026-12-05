@@ -4,6 +4,12 @@ Nakatanggap ng text pagkatapos magbayad? Puwedeng ipasa ng iPhone Shortcuts ang 
 
 [Download sa Philippine App Store](https://apps.apple.com/ph/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_shortcuts_sms_ph&mt=8) · [Add the official shortcut](https://www.icloud.com/shortcuts/befc8b3c25a1426da11161b12a4898c0) · [English setup guide](README.md)
 
+## Halimbawa ng SMS na na-log
+
+Sample alert lang ito. Makikita ang ₱1,250.50 na gastos sa Kanto Kitchen sa Demo Wallet, pati ang rule na tumutugma sa text.
+
+![Sample na bank SMS at ₱1,250.50 na na-log sa Simply Finance](media/bank-sms-ph.gif)
+
 ## Gumawa ng rule gamit ang purchase alert
 
 1. Sa Simply Finance, buksan ang **Settings → Auto Transactions**. I-paste ang isang purchase SMS sa **Paste a bank alert**, tapos piliin ang **Make Rule From Message**.
@@ -19,6 +25,8 @@ Nakatanggap ng text pagkatapos magbayad? Puwedeng ipasa ng iPhone Shortcuts ang 
 Ang rule sa halimbawa ay para sa `Purchase:` na text. Gumamit ng wording na para talaga sa bayad. Iwasang gumamit ng salitang kasama rin sa refund, reversal, transfer, o OTP.
 
 ## I-set up ang Message automation sa Shortcuts
+
+Dapat sa **Messages** app dumarating ang alert. Kung notification lang sa bank app, puwede mong gamitin ang Quick Add widget para i-log ang gastos.
 
 1. Sa iPhone, buksan ang iCloud link sa itaas at idagdag ang **Add transaction**.
 2. Sa **Shortcuts → Automation**, gumawa ng automation gamit ang **Message**. Kung available, piliin ang bank sender. Sa **Message Contains**, ilagay ang paulit-ulit na purchase wording mula sa SMS ng bangko mo.
