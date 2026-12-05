@@ -16,7 +16,7 @@ For cash purchases or spending without a matching alert, [log an expense from yo
 ## Make a rule in Simply Finance
 
 1. Open **Settings → Auto Transactions** on your iPhone.
-2. Paste a purchase alert in **Paste a bank alert** and tap **Make Rule From Message**.
+2. Paste a purchase alert in **Paste a bank alert**. Check the detected amount in the preview, then tap **Make Rule From Message**. Pasting the sample does not add an expense.
 3. Check the detected pattern, assign the account that was charged, and tap **Save**. Use one rule for each message format your bank sends.
 
 | Example | What you enter or see |
@@ -34,6 +34,6 @@ Use the wording from your own purchase alert. In Simply Finance 3.0 for iPhone, 
 3. Under **Message Contains**, enter words that repeat in your bank’s purchase alerts. Choose the bank as **Sender** if it can be selected.
 4. Choose **Run Immediately**, then select **Add transaction**.
 
-After the next matching message, check the expense’s amount, category, and account. If it does not appear, open **Auto Transactions → Message Log**. An empty log points to the Shortcuts trigger. If the message is present, compare the result and wording with your saved rule. Supported alert formats vary by bank.
+Use a purchase alert you receive in **Messages**. For an alert that only appears inside a bank app, [use Quick Add](quick-add-iphone.md). After the next matching message, check the expense’s amount, category, and account. If it does not appear, open **Auto Transactions → Message Log**. An empty log points to the Shortcuts trigger. If the message is present, compare the result and wording with your saved rule. Supported alert formats vary by bank.
 
 I’m Jerico, the developer of Simply Finance. If a setup step is unclear, I’d like to hear where you got stuck. Use a fictional alert in any example you share. [Send feedback](https://simplyfinance.app/feedback) · [Simply Finance website](https://simplyfinance.app/) · [Apple’s guide to Message triggers](https://support.apple.com/guide/shortcuts/communication-triggers-apdd711f9dff/ios)
