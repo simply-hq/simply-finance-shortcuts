@@ -14,7 +14,7 @@ Wenn deine Bank eine SMS zu einem Einkauf schickt, kann eine iPhone-Automation d
 
 Bei der fiktiven SMS `Paid 45.67 to Corner Shop` liest das Muster `Paid {amount} to {merchant}` den Betrag und den Händlernamen aus. Verwende beim Einrichten den Wortlaut deiner Bank.
 
-Simply Finance 3.0 für das iPhone kann Beträge mit Dezimalkomma falsch erfassen. Erfasse solche Ausgaben von Hand.
+Simply Finance 3.0 für das iPhone kann Beträge mit Dezimalkomma falsch erfassen. Das [Widget für die manuelle Eingabe](quick-add-iphone.de.md) hilft bei solchen Ausgaben und bei Benachrichtigungen, die nur in deiner Bank-App erscheinen.
 
 ## Die Automation in „Kurzbefehle“ einrichten
 
