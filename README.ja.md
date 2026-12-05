@@ -4,6 +4,8 @@
 
 [日本のApp Storeで入手](https://apps.apple.com/jp/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_shortcuts_sms_jp&mt=8) · [公式ショートカットを追加](https://www.icloud.com/shortcuts/befc8b3c25a1426da11161b12a4898c0) · [English guide](README.md)
 
+現金で支払ったときや、利用通知がカード会社のアプリにだけ届くときは、[iPhoneのウィジェットから支出を記録する方法](quick-add-iphone.ja.md)をご覧ください。
+
 ## Simply Financeでルールを作る
 
 1. **設定 → 自動トランザクション → ルールの追加**を開きます。
