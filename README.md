@@ -7,6 +7,7 @@ Simply Finance is free, private, and ad-free. These guides show how to log spend
 ## Start here
 
 - [Log a ₱100 lunch from your Lock Screen](quick-add-iphone.md).
+- [Log a peso expense with Back Tap, the Action button, or a Lock Screen control](log-expense-action-button-iphone.md).
 - [Start with your current cash and GCash balances](getting-started-philippines.md).
 - [Track a recurring bill](recurring-bill-iphone.md) or [record a credit card payment](credit-card-payment-philippines.md).
 - [Turn supported bank texts into expenses](#turn-bank-texts-into-expenses-on-iphone).

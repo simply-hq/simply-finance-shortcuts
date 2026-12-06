@@ -26,7 +26,7 @@ New to the app? [Set up your cash and GCash balances](getting-started-philippine
 
 To save as soon as you tap **Food**, turn on **Tap category to save** in **Settings → Customize → Screens & Shortcuts → Transaction Entry**. Fill in the required fields first. The same settings screen has **Account pills**, which lets you choose the account from the form. You can also open the expense form using **+** inside Simply Finance.
 
-You can also [dictate an expense from Home](dictate-expense-iphone.md). For purchase alerts that arrive in Messages, see the [Taglish bank SMS setup](bank-sms-philippines.md).
+You can also [dictate an expense from Home](dictate-expense-iphone.md). With Simply Finance 3.1, you can [run an expense shortcut with Back Tap or the Action button](log-expense-action-button-iphone.md). For purchase alerts that arrive in Messages, see the [Taglish bank SMS setup](bank-sms-philippines.md).
 
 After you log a purchase, [check the day’s spending estimate in Monthly pulse](monthly-pulse-iphone.md).
 
