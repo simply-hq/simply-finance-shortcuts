@@ -19,6 +19,8 @@ For cash purchases or spending without a matching alert, [log an expense from yo
 2. Paste a purchase alert in **Paste a bank alert**. Check the detected amount in the preview, then tap **Make Rule From Message**. Pasting the sample does not add an expense.
 3. Check the detected pattern, assign the account that was charged, and tap **Save**. Use one rule for each message format your bank sends.
 
+If two cards use the same alert format, an **Account override** can use a distinctive phrase such as `Card ending in 4321` to choose a different account. A matching alert that resolves neither a card suffix nor a keyword uses the **Default Account**. [See the fictional two-card example](bank-sms-philippines.md#dalawang-card-pareho-ang-format-ng-sms).
+
 | Example | What you enter or see |
 |---|---|
 | Fictional purchase text | `Paid 45.67 to Corner Shop` |

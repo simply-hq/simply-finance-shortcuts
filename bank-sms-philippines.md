@@ -18,7 +18,7 @@ Sample alert lang ito. Makikita ang ₱1,250.50 na gastos sa Kanto Kitchen sa De
 
 1. Sa Simply Finance, buksan ang **Settings → Manage Money → Auto Transactions**. I-paste ang isang purchase SMS sa **Paste a bank alert**. I-check muna kung tama ang amount sa preview, tapos piliin ang **Make Rule From Message**.
 2. Tingnan kung nasa tamang puwesto ang `{amount}` at `{merchant}`. Panatilihin ang wording ng SMS mo. Sa halimbawa sa ibaba, kasama ang `PHP` sa mismong rule at ang numerong kasunod nito ang kinukuha ng `{amount}`.
-3. Piliin ang **PHP account** na nabawasan at i-save ang rule. Gumamit ng hiwalay na rule kung iba ang format ng SMS o ibang card ang na-charge. Ang pag-paste ng sample ay preview lang, kaya wala pang expense na mase-save.
+3. Piliin ang **PHP account** na nabawasan at i-save ang rule. Gumamit ng hiwalay na rule kung magkaiba ang format ng mga SMS. Ang pag-paste ng sample ay preview lang, kaya wala pang expense na mase-save.
 
 | | Halimbawa |
 | --- | --- |
@@ -27,6 +27,16 @@ Sample alert lang ito. Makikita ang ₱1,250.50 na gastos sa Kanto Kitchen sa De
 | Dapat lumabas sa Simply Finance | **₱1,250.50** na expense sa napiling account, para sa **Kanto Kitchen** |
 
 Ang rule sa halimbawa ay para sa `Purchase:` na text. Gumamit ng wording na para talaga sa bayad. Iwasang gumamit ng salitang kasama rin sa refund, reversal, transfer, o OTP.
+
+## Dalawang card, pareho ang format ng SMS
+
+Halimbawa, parehong ganito ang purchase alert ng dalawang card: `[DemoBank] Purchase: PHP 95.00 at Kanto Kitchen. Card ending in 4321`.
+
+1. I-edit ang rule at gamitin ang pattern na `[DemoBank] Purchase: PHP {amount} at {merchant}. Card ending in {account_suffix}`.
+2. Sa **Default Account**, piliin ang account ng unang demo card. Sa **Account overrides**, ilagay ang `Card ending in 4321` bilang **Keyword**, i-tap ang **Choose**, at piliin ang account ng pangalawang card. I-save ang rule.
+3. Subukan ang isang sample mula sa bawat card at i-check ang **account** pati ang **amount** sa preview. Kung tumutugma ang nahuling digits sa dulo ng pangalan ng isang account, iyon ang uunahin ng app bago nito tingnan ang keyword.
+
+Kapag tumugma ang alert sa rule pero walang natukoy na card o keyword, gagamitin ang **Default Account**. Kung dalawang partikular na card lang ang gusto mong isama, gumamit ng hiwalay na rule para sa bawat isa at ilagay sa pattern ang mismong huling apat na digit. Gawa-gawa ang lahat ng numero sa halimbawa.
 
 ## I-set up ang Message automation sa Shortcuts
 
