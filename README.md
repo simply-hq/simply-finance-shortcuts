@@ -18,6 +18,7 @@ Simply Finance is free, private, and ad-free. These guides show how to log spend
 - **Philippines** — [Watch a fictional ₱1,250.50 purchase get logged and follow the Taglish setup](bank-sms-philippines.md#halimbawa-ng-sms-na-na-log) · [See how Monthly pulse works after bills](monthly-pulse-iphone.md) · [Track a ₱1,299 monthly internet bill](recurring-bill-iphone.md) · [Track a GCash cash-in and purchase](gcash-cash-in-iphone.md) · [Start with your current cash and GCash balances](getting-started-philippines.md) · [Record a credit card payment](credit-card-payment-philippines.md)
 - **Brasil** — [Registre um Pix entre suas contas ou um Pix para uma compra](pix-transferencia-iphone.pt-BR.md).
 - **India** — [Set up a matching UPI purchase SMS](bank-sms-india.md).
+- **Malaysia** — [Rekod bayaran DuitNow QR dan pindahan antara akaun sendiri](duitnow-iphone.ms-MY.md).
 
 ## Turn bank texts into expenses on iPhone
 
