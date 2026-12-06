@@ -19,3 +19,5 @@ Na Tela de Início, mantenha pressionada uma área vazia, toque em **Editar** e 
 3. Escolha uma categoria e toque em **Salvar**. Confira se a despesa apareceu em **Atividade recente**.
 
 Para salvar ao escolher a categoria, vá em **Configurações → Personalizar → Telas e atalhos → Lançamento de transação** e ative **Tocar em uma categoria para salvar**. Preencha os campos obrigatórios e confira a conta antes de tocar na categoria. Na mesma tela, a opção **Contas como botões** permite escolher a conta direto no formulário.
+
+Fez um Pix? [Veja como registrar uma transferência entre suas contas e uma compra](pix-transferencia-iphone.pt-BR.md).
