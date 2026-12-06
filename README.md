@@ -1,18 +1,31 @@
-# Turn bank texts into expenses on iPhone
+# Simply Finance for iPhone
+
+Simply Finance is free, private, and ad-free. These guides show how to log spending, track bills, and record supported bank alerts.
+
+[Get Simply Finance for iPhone](https://apps.apple.com/us/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_shortcuts_sms&mt=8) · [Get Simply Finance in the Philippine App Store](https://apps.apple.com/ph/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_shortcuts_readme_ph&mt=8)
+
+## Start here
+
+- [Log a ₱100 lunch from your Lock Screen](quick-add-iphone.md).
+- [Start with your current cash and GCash balances](getting-started-philippines.md).
+- [Track a recurring bill](recurring-bill-iphone.md) or [record a credit card payment](credit-card-payment-philippines.md).
+- [Turn supported bank texts into expenses](#turn-bank-texts-into-expenses-on-iphone).
 
 [Deutsch](README.de.md) · [Español de México](README.es-MX.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [한국어](README.ko.md) · [日本語](README.ja.md)
 
-When your bank sends a purchase alert, an iPhone Shortcuts automation can pass the message to Simply Finance. A rule reads the amount and merchant and puts the expense in the account you choose. Simply Finance is free and works without a bank login.
-
-[Get Simply Finance for iPhone](https://apps.apple.com/us/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_shortcuts_sms&mt=8) · [Add the official shortcut](https://www.icloud.com/shortcuts/befc8b3c25a1426da11161b12a4898c0)
-
-For cash purchases or spending without a matching alert, [log an expense from your iPhone Lock Screen](quick-add-iphone.md) · [Panduan widget dalam Bahasa Indonesia](quick-add-iphone.id.md) · [Hướng dẫn tiện ích bằng tiếng Việt](quick-add-iphone.vi.md) · [Guide du widget en français](quick-add-iphone.fr.md) · [Guia do widget em português do Brasil](quick-add-iphone.pt-BR.md) · [Guía del widget en español](quick-add-iphone.es.md) · [Anleitung auf Deutsch](quick-add-iphone.de.md) · [한국어 위젯 안내](quick-add-iphone.ko.md) · [日本語のウィジェットガイド](quick-add-iphone.ja.md).
-
 ## Regional setup guides
 
-- **Philippines** — [Watch a fictional ₱1,250.50 purchase get logged and follow the Taglish setup](bank-sms-philippines.md#halimbawa-ng-sms-na-na-log). [Get Simply Finance in the Philippine App Store](https://apps.apple.com/ph/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_shortcuts_readme_ph&mt=8) · [See how Monthly pulse works after bills](monthly-pulse-iphone.md) · [Track a ₱1,299 monthly internet bill](recurring-bill-iphone.md) · [Track a GCash cash-in and purchase](gcash-cash-in-iphone.md) · [Start with your current cash and GCash balances](getting-started-philippines.md) · [Record a credit card payment](credit-card-payment-philippines.md)
+- **Philippines** — [Watch a fictional ₱1,250.50 purchase get logged and follow the Taglish setup](bank-sms-philippines.md#halimbawa-ng-sms-na-na-log) · [See how Monthly pulse works after bills](monthly-pulse-iphone.md) · [Track a ₱1,299 monthly internet bill](recurring-bill-iphone.md) · [Track a GCash cash-in and purchase](gcash-cash-in-iphone.md) · [Start with your current cash and GCash balances](getting-started-philippines.md) · [Record a credit card payment](credit-card-payment-philippines.md)
 - **Brasil** — [Registre um Pix entre suas contas ou um Pix para uma compra](pix-transferencia-iphone.pt-BR.md).
 - **India** — [Set up a matching UPI purchase SMS](bank-sms-india.md).
+
+## Turn bank texts into expenses on iPhone
+
+When your bank sends a purchase alert, an iPhone Shortcuts automation can pass the message to Simply Finance. A rule reads the amount and merchant and puts the expense in the account you choose. Simply Finance is free and works without a bank login.
+
+[Add the official shortcut](https://www.icloud.com/shortcuts/befc8b3c25a1426da11161b12a4898c0)
+
+For cash purchases or spending without a matching alert, [log an expense from your iPhone Lock Screen](quick-add-iphone.md) · [Panduan widget dalam Bahasa Indonesia](quick-add-iphone.id.md) · [Hướng dẫn tiện ích bằng tiếng Việt](quick-add-iphone.vi.md) · [Guide du widget en français](quick-add-iphone.fr.md) · [Guia do widget em português do Brasil](quick-add-iphone.pt-BR.md) · [Guía del widget en español](quick-add-iphone.es.md) · [Anleitung auf Deutsch](quick-add-iphone.de.md) · [한국어 위젯 안내](quick-add-iphone.ko.md) · [日本語のウィジェットガイド](quick-add-iphone.ja.md).
 
 ## Make a rule in Simply Finance
 
