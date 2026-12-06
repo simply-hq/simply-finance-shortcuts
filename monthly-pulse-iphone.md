@@ -15,3 +15,5 @@ Monthly pulse estimates how much you can spend per day through the end of the mo
 In this example, the monthly budget is **₱6,500**. After **₱400** in recorded expenses and **₱1,299** set aside for internet, **₱4,801** remains. Spread over **26 days**, that’s about **₱184.65 per day**.
 
 The numbers are fictional. Your estimate changes as you log spending or update the budget and planned bills. Record recent purchases before using it to plan the rest of the month. [Log a purchase with Quick Add](quick-add-iphone.md).
+
+[Set up and record a recurring internet bill](recurring-bill-iphone.md).
