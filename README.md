@@ -15,7 +15,7 @@ For cash purchases or spending without a matching alert, [log an expense from yo
 
 ## Make a rule in Simply Finance
 
-1. Open **Settings → Auto Transactions** on your iPhone.
+1. Open **Settings → Manage Money → Auto Transactions** on your iPhone.
 2. Paste a purchase alert in **Paste a bank alert**. Check the detected amount in the preview, then tap **Make Rule From Message**. Pasting the sample does not add an expense.
 3. Check the detected pattern, assign the account that was charged, and tap **Save**. Use one rule for each message format your bank sends.
 

@@ -18,4 +18,4 @@ Vous pouvez aussi ajouter le widget sur l’écran d’accueil. Appuyez longueme
 2. Saisissez **2,80 €**, choisissez le compte utilisé pour le paiement et sélectionnez la catégorie voulue.
 3. Touchez **Enregistrer**. La dépense apparaît dans **Activité récente**.
 
-Pour enregistrer la dépense dès que vous choisissez la catégorie, activez **Toucher une catégorie pour enregistrer** dans **Saisie de transaction**, dans les paramètres de Simply Finance. Vérifiez d’abord le montant et le compte.
+Pour enregistrer la dépense dès que vous choisissez la catégorie, activez **Toucher une catégorie pour enregistrer** sous **Paramètres → Personnaliser → Écrans et raccourcis → Saisie de transaction**. Vérifiez d’abord le montant et le compte.

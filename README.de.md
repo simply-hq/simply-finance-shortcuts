@@ -8,7 +8,7 @@ Wenn deine Bank eine SMS zu einem Einkauf schickt, kann eine iPhone-Automation d
 
 ## Die Regel in Simply Finance anlegen
 
-1. Öffne **Einstellungen → Automatische Transaktionen**.
+1. Öffne **Einstellungen → Geld verwalten → Automatische Transaktionen**.
 2. Füge unter **Fügen Sie eine Bankbenachrichtigung ein** eine Kauf-SMS ein und tippe auf **Machen Sie eine Regel aus einer Nachricht**.
 3. Prüfe das erkannte Muster, wähle das belastete Konto und tippe auf **Speichern**. Für weitere SMS-Formate kannst du eigene Regeln anlegen.
 

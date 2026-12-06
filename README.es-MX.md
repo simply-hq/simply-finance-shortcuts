@@ -8,7 +8,7 @@ Si pagas en efectivo o el aviso solo llega a la app de tu banco, puedes [anotar 
 
 ## Crea la regla en Simply Finance
 
-1. Ve a **Configuración → Transacciones automáticas** y pulsa **Agregar regla**.
+1. Ve a **Configuración → Administrar dinero → Transacciones automáticas** y pulsa **Agregar regla**.
 2. Escribe una plantilla con las palabras que usa tu banco. Pon `{amount}` donde va el importe y `{merchant}` donde va el nombre del comercio. Deja el símbolo de pesos fuera de `{amount}`.
 3. Elige la cuenta en MXN donde se hizo el cargo y guarda la regla.
 

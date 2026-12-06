@@ -10,7 +10,7 @@
 
 ## 在 Simply Finance 里建立规则
 
-1. 打开 **Settings → Auto Transactions**。
+1. 打开 **Settings → Manage Money → Auto Transactions**。
 2. 把一条消费短信粘贴到 **Paste a bank alert**，点 **Make Rule From Message**。
 3. 检查识别出的格式，选中扣款账户，再点 **Save**。银行有多种短信格式时，可以分别建规则。
 

@@ -16,7 +16,7 @@ Sample alert lang ito. Makikita ang ₱1,250.50 na gastos sa Kanto Kitchen sa De
 
 ## Gumawa ng rule gamit ang purchase alert
 
-1. Sa Simply Finance, buksan ang **Settings → Auto Transactions**. I-paste ang isang purchase SMS sa **Paste a bank alert**. I-check muna kung tama ang amount sa preview, tapos piliin ang **Make Rule From Message**.
+1. Sa Simply Finance, buksan ang **Settings → Manage Money → Auto Transactions**. I-paste ang isang purchase SMS sa **Paste a bank alert**. I-check muna kung tama ang amount sa preview, tapos piliin ang **Make Rule From Message**.
 2. Tingnan kung nasa tamang puwesto ang `{amount}` at `{merchant}`. Panatilihin ang wording ng SMS mo. Sa halimbawa sa ibaba, kasama ang `PHP` sa mismong rule at ang numerong kasunod nito ang kinukuha ng `{amount}`.
 3. Piliin ang **PHP account** na nabawasan at i-save ang rule. Gumamit ng hiwalay na rule kung iba ang format ng SMS o ibang card ang na-charge. Ang pag-paste ng sample ay preview lang, kaya wala pang expense na mase-save.
 

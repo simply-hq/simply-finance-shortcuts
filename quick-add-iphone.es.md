@@ -20,6 +20,6 @@ En la pantalla de inicio, mantén presionada un área vacía, toca **Editar** y 
 2. Introduce el importe en la moneda de tu cuenta. Como ejemplo, usa **2,80 €**, **45 MXN** o **2.500 CLP**.
 3. Selecciona tu cuenta de efectivo y una categoría. Toca **Guardar** y revisa el gasto en **Actividad reciente**.
 
-Si prefieres guardar al tocar la categoría, activa **Tocar una categoría para guardar** en **Configuración → Pantallas y atajos → Registro de transacciones**. Completa los campos obligatorios y revisa el importe y la cuenta antes de tocar la categoría. En esa misma pantalla, **Cuentas como botones** permite cambiar de cuenta desde el formulario.
+Si prefieres guardar al tocar la categoría, activa **Tocar una categoría para guardar** en **Configuración → Personalizar → Pantallas y atajos → Registro de transacciones**. Completa los campos obligatorios y revisa el importe y la cuenta antes de tocar la categoría. En esa misma pantalla, **Cuentas como botones** permite cambiar de cuenta desde el formulario.
 
 Si recibes avisos de compra por SMS que puedes ver en Mensajes, consulta la [guía de automatización para México](README.es-MX.md).

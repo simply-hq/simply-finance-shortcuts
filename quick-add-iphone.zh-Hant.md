@@ -20,6 +20,6 @@
 2. 輸入金額，確認付款帳戶，再選擇類別，例如 **Food**。
 3. 點 **Save**，然後到 **Recent activity** 確認這筆支出。
 
-想點選類別就儲存？打開 **Settings → Screens & Shortcuts → Transaction Entry**，開啟 **Tap category to save**。填完必填欄位後，點選類別就會儲存。在同一頁開啟 **Account pills**，還可以直接在表單上點選帳戶。
+想點選類別就儲存？打開 **Settings → Customize → Screens & Shortcuts → Transaction Entry**，開啟 **Tap category to save**。填完必填欄位後，點選類別就會儲存。在同一頁開啟 **Account pills**，還可以直接在表單上點選帳戶。
 
 如果銀行會發送消費簡訊或短訊，也可以參考[銀行消費通知自動記帳指南](README.zh-Hant.md)。

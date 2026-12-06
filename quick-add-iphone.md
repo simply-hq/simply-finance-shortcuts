@@ -22,7 +22,7 @@ You can also add **Quick Actions** to the Home Screen. Touch and hold a blank pa
 2. Enter **₱100**. Check the account and tap **Food**.
 3. Tap **Save**. You can check the entry in **Recent activity**.
 
-To save as soon as you tap **Food**, turn on **Tap category to save** in **Settings → Screens & Shortcuts → Transaction Entry**. Fill in the required fields first. The same settings screen has **Account pills**, which lets you choose the account from the form. You can also open the expense form using **+** inside Simply Finance.
+To save as soon as you tap **Food**, turn on **Tap category to save** in **Settings → Customize → Screens & Shortcuts → Transaction Entry**. Fill in the required fields first. The same settings screen has **Account pills**, which lets you choose the account from the form. You can also open the expense form using **+** inside Simply Finance.
 
 You can also [dictate an expense from Home](dictate-expense-iphone.md). For purchase alerts that arrive in Messages, see the [Taglish bank SMS setup](bank-sms-philippines.md).
 

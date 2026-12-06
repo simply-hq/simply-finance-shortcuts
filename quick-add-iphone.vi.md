@@ -20,4 +20,4 @@ Bạn cũng có thể thêm **Quick Actions** vào màn hình chính hoặc mở
 2. Nhập **35000** cho ví dụ ly cà phê 35.000 ₫. Chọn đúng tài khoản đã dùng để thanh toán, chẳng hạn **Tiền mặt** hoặc **Ví điện tử** do bạn tạo.
 3. Chọn danh mục ăn uống rồi chạm **Save**. Bạn sẽ thấy khoản chi trong **Recent activity**.
 
-Nếu muốn lưu ngay khi chọn danh mục, vào **Settings → Screens & Shortcuts → Transaction Entry** và bật **Tap category to save**. Nhập số tiền và kiểm tra tài khoản trước khi chạm danh mục. Tùy chọn **Account pills** trong cùng màn hình giúp bạn đổi tài khoản ngay trên biểu mẫu.
+Nếu muốn lưu ngay khi chọn danh mục, vào **Settings → Customize → Screens & Shortcuts → Transaction Entry** và bật **Tap category to save**. Nhập số tiền và kiểm tra tài khoản trước khi chạm danh mục. Tùy chọn **Account pills** trong cùng màn hình giúp bạn đổi tài khoản ngay trên biểu mẫu.

@@ -20,6 +20,6 @@ Auf dem Home-Bildschirm hältst du eine freie Stelle gedrückt und gehst über *
 2. Trag den Betrag ein, zum Beispiel **2,80 €** oder **CHF 4.50**, und wähle dein Bargeldkonto.
 3. Wähle eine Kategorie und tippe auf **Speichern**. Der Eintrag erscheint unter **Aktuelle Aktivität**.
 
-Für den schnelleren Ablauf aktiviere **Zum Speichern auf Kategorie tippen** unter **Einstellungen → Bildschirme & Kurzbefehle → Transaktionseingabe**. Prüfe zuerst den Betrag und das Konto. Sobald die Pflichtfelder ausgefüllt sind, speichert ein Tipp auf die Kategorie den Eintrag. Mit **Konten als Buttons** wählst du das Konto direkt im Formular.
+Für den schnelleren Ablauf aktiviere **Zum Speichern auf Kategorie tippen** unter **Einstellungen → Anpassen → Bildschirme & Kurzbefehle → Transaktionseingabe**. Prüfe zuerst den Betrag und das Konto. Sobald die Pflichtfelder ausgefüllt sind, speichert ein Tipp auf die Kategorie den Eintrag. Mit **Konten als Buttons** wählst du das Konto direkt im Formular.
 
 Du kannst hier auch Käufe erfassen, wenn die Mitteilung nur in deiner Bank-App erscheint oder die SMS einen Betrag mit Dezimalkomma enthält.

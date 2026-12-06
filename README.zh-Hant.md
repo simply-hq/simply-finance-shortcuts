@@ -10,7 +10,7 @@
 
 ## 在 Simply Finance 建立規則
 
-1. 開啟 **Settings → Auto Transactions**。
+1. 開啟 **Settings → Manage Money → Auto Transactions**。
 2. 把一則消費簡訊貼到 **Paste a bank alert**，再點 **Make Rule From Message**。
 3. 確認 App 辨識的格式，選擇扣款帳戶，再點 **Save**。如果銀行有多種訊息格式，可以各建一條規則。
 

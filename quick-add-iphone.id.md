@@ -18,4 +18,4 @@ Untuk memasangnya di Layar Utama, sentuh dan tahan area kosong, lalu ketuk **Edi
 2. Masukkan **Rp25.000**. Periksa akun yang dipakai, misalnya Tunai, lalu pilih kategori makan.
 3. Ketuk **Simpan**. Transaksi akan muncul di **Aktivitas terkini**.
 
-Kalau ingin langsung menyimpan saat memilih kategori, aktifkan **Ketuk kategori untuk menyimpan** di bagian **Entri Transaksi** dalam pengaturan tampilan. Isi nominal dan periksa akun dulu sebelum mengetuk kategori.
+Kalau ingin langsung menyimpan saat memilih kategori, aktifkan **Ketuk kategori untuk menyimpan** di **Pengaturan → Sesuaikan → Layar & Pintasan → Entri Transaksi**. Isi nominal dan periksa akun dulu sebelum mengetuk kategori.

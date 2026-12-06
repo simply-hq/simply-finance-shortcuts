@@ -6,7 +6,7 @@ Use this setup when your bank sends you an SMS after a UPI purchase. Apple Short
 
 ## Set up a rule for one purchase message
 
-1. Open **Settings → Auto Transactions** in Simply Finance. Paste a purchase alert and tap **Make Rule From Message**, or tap **Add Rule** to enter the template yourself.
+1. Open **Settings → Manage Money → Auto Transactions** in Simply Finance. Paste a purchase alert and tap **Make Rule From Message**, or tap **Add Rule** to enter the template yourself.
 2. Keep the bank’s repeated wording. Put `{amount}` where the digits change and `{merchant}` where the store name changes. Keep the currency symbol in the template before the amount.
 3. Choose the INR account that was charged and save the rule.
 
