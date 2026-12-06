@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-收到銀行的消費簡訊或短訊時，可以用 iPhone「捷徑」把符合條件的訊息交給 Simply Finance。App 會依你設定的規則讀取金額和店家，並記到你指定的帳戶。App 免費，無須登入銀行。目前可使用英文介面，以下保留 App 裡的英文選項名稱。
+收到銀行的消費簡訊或短訊時，可以用 iPhone「捷徑」把符合條件的訊息交給 Simply Finance。App 會依你設定的規則讀取金額和店家，並記到你指定的帳戶。App 免費，無須登入銀行。3.1 已加入簡體中文介面。本指南採用繁體中文撰寫，步驟中的按鈕名稱以英文介面為準。
 
 [台灣 App Store](https://apps.apple.com/tw/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_shortcuts_sms_tw&mt=8) · [香港 App Store](https://apps.apple.com/hk/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_shortcuts_sms_hk&mt=8) · [加入官方 iCloud 捷徑](https://www.icloud.com/shortcuts/befc8b3c25a1426da11161b12a4898c0)
 
@@ -16,7 +16,7 @@
 
 例如虛構訊息 `Paid 45.67 to Corner Shop`，可用規則 `Paid {amount} to {merchant}` 讀取金額和店家。設定時，請以銀行實際發送的訊息為準。
 
-Simply Finance iPhone 版 3.0 可能會誤讀以逗號作為小數點的金額。如果銀行簡訊採用這種格式，請手動記帳。
+儲存規則前請確認預覽金額。如果小數點、逗號或幣別造成辨識錯誤，可先手動記帳。
 
 ## 在「捷徑」設定自動化
 

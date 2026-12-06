@@ -2,7 +2,7 @@
 
 [English](quick-add-iphone.md) · [简体中文](quick-add-iphone.zh-CN.md)
 
-午餐花了 NT$80 或 HK$45？在鎖定畫面點一下 **+**，就能開啟 Simply Finance 的記帳表單。Simply Finance 是一款免費、無廣告的記帳與預算 App。以下保留 3.0 版 App 的英文按鈕名稱，方便你對照畫面。
+午餐花了 NT$80 或 HK$45？在鎖定畫面點一下 **+**，就能開啟 Simply Finance 的記帳表單。Simply Finance 是一款免費、無廣告的記帳與預算 App。3.1 已加入簡體中文介面。本指南採用繁體中文撰寫，步驟中的按鈕名稱以英文介面為準。
 
 [台灣 App Store](https://apps.apple.com/tw/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_quickadd_tw&mt=8) · [香港 App Store](https://apps.apple.com/hk/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_quickadd_hk&mt=8)
 
