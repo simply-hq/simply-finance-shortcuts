@@ -56,4 +56,6 @@ Pagdating ng susunod na purchase SMS, buksan ang **Settings → Manage Money →
 | **Saved** | Hanapin ang gastos sa **Recent activity** at i-check ang amount, category, at account. |
 | **Transaction updated** | Na-update ang dati nang entry. I-check muna iyon bago i-log ulit ang gastos. |
 
+Nagbabayad gamit ang Apple Pay? [I-set up ang pag-log mula sa Wallet](apple-pay-iphone-philippines.md).
+
 May step bang dapat mas malinaw? [Send feedback](https://simplyfinance.app/feedback). Gumamit ng gawa-gawang text kung magse-share ng halimbawa.

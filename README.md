@@ -10,6 +10,7 @@ Simply Finance is free, private, and ad-free. These guides show how to log spend
 - [Start with your current cash and GCash balances](getting-started-philippines.md).
 - [Track a recurring bill](recurring-bill-iphone.md) or [record a credit card payment](credit-card-payment-philippines.md).
 - [Turn supported bank texts into expenses](#turn-bank-texts-into-expenses-on-iphone).
+- [Log Apple Pay purchases from an eligible Philippine Wallet card](apple-pay-iphone-philippines.md).
 
 [Deutsch](README.de.md) · [Español de México](README.es-MX.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [한국어](README.ko.md) · [日本語](README.ja.md)
 

@@ -17,3 +17,5 @@ Use the balances you see today. You can leave your old spreadsheet where it is. 
 Tap **+** in Simply Finance. Enter **₱100**, choose the **GCash** account and **Food** category, then tap **Save**. GCash now shows **₱400** and Cash stays at **₱300**, for a combined balance of **₱700**. These are demo amounts.
 
 [Set up Quick Add from your Lock Screen or Home Screen](quick-add-iphone.md). If you move money into GCash, [record it as a transfer between accounts](gcash-cash-in-iphone.md).
+
+If you pay with an eligible card in Wallet, [set up Apple Pay logging](apple-pay-iphone-philippines.md). You can also [log supported bank texts automatically](bank-sms-philippines.md).
