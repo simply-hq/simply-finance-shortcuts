@@ -1,6 +1,6 @@
 # Bayad na ’yung internet? Track a monthly bill on iPhone
 
-[日本語](recurring-bill-iphone.ja.md)
+[日本語](recurring-bill-iphone.ja.md) · [Español](recurring-bill-iphone.es.md)
 
 Set up the schedule once. Each time the bill comes due, Simply Finance shows it on Home so you can record the expense after you pay it.
 
