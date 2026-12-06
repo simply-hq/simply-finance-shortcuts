@@ -10,7 +10,7 @@ For cash purchases or spending without a matching alert, [log an expense from yo
 
 ## Regional setup guides
 
-- **Philippines** — [Watch a fictional ₱1,250.50 purchase get logged and follow the Taglish setup](bank-sms-philippines.md#halimbawa-ng-sms-na-na-log). [Get Simply Finance in the Philippine App Store](https://apps.apple.com/ph/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_shortcuts_readme_ph&mt=8) · [See how Monthly pulse works after bills](monthly-pulse-iphone.md) · [Track a ₱1,299 monthly internet bill](recurring-bill-iphone.md) · [Track a GCash cash-in and purchase](gcash-cash-in-iphone.md)
+- **Philippines** — [Watch a fictional ₱1,250.50 purchase get logged and follow the Taglish setup](bank-sms-philippines.md#halimbawa-ng-sms-na-na-log). [Get Simply Finance in the Philippine App Store](https://apps.apple.com/ph/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_shortcuts_readme_ph&mt=8) · [See how Monthly pulse works after bills](monthly-pulse-iphone.md) · [Track a ₱1,299 monthly internet bill](recurring-bill-iphone.md) · [Track a GCash cash-in and purchase](gcash-cash-in-iphone.md) · [Start with your current cash and GCash balances](getting-started-philippines.md)
 - **Brasil** — [Registre um Pix entre suas contas ou um Pix para uma compra](pix-transferencia-iphone.pt-BR.md).
 - **India** — [Set up a matching UPI purchase SMS](bank-sms-india.md).
 

@@ -18,6 +18,8 @@ You can also add **Quick Actions** to the Home Screen. Touch and hold a blank pa
 
 ## Log your first expense
 
+New to the app? [Set up your cash and GCash balances](getting-started-philippines.md) before recording your first expense.
+
 1. Tap **+** on the widget. Unlock your iPhone if prompted.
 2. Enter **₱100**. Check the account and tap **Food**.
 3. Tap **Save**. You can check the entry in **Recent activity**.
