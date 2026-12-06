@@ -22,6 +22,8 @@ Here’s how the fictional balances look.
 | Cash in ₱500 | ₱500 | ₱500 | ₱1,000 | ₱0 |
 | Pay ₱100 for lunch | ₱500 | ₱400 | ₱900 | ₱100 |
 
+[Download the free GCash worksheet (.xlsx)](templates/gcash-cash-in-worksheet.xlsx?raw=true) to try the example or log your own cash-ins and purchases in pesos. The sheet updates your Cash, Bank, and GCash balances as you enter transactions.
+
 Simply Finance records payments and transfers in your budget. You still move and spend the money in GCash or through your usual payment method. The **GCash** account here is a label you create in Simply Finance.
 
 [Set up Quick Add for small purchases](quick-add-iphone.md).
