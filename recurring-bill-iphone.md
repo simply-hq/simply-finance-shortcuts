@@ -22,3 +22,5 @@ Set up the schedule once. Each time the bill comes due, Simply Finance shows it 
 The amount and balances shown here are fictional. Simply Finance records the expense in your budget. Pay the bill through your usual payment method.
 
 [See how upcoming bills affect your daily budget](monthly-pulse-iphone.md).
+
+[Record a credit card purchase and its payment](credit-card-payment-philippines.md).
