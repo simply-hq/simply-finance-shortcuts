@@ -20,10 +20,14 @@ El resultado esperado es un gasto de **$249.00 MXN** en **Librería Ejemplo**. E
 
 ## Activa el atajo al recibir el mensaje
 
+En iOS 27 o posterior, crea la automatización de mensaje dentro de un atajo nuevo. Agrega la acción **Analizar texto de transacción** de Simply Finance y usa la entrada del atajo como texto. [Pasos y captura en inglés](README.md#ios-27-and-later).
+
+### iOS 26 y anteriores
+
 1. Abre el enlace de iCloud en tu iPhone y agrega **Add transaction**.
 2. En **Atajos → Automatización**, toca **+** y elige **Mensaje**. Usa una frase que sólo aparezca en alertas de compras y selecciona el remitente del banco si está disponible.
 3. Elige la opción para ejecutar de inmediato y selecciona **Add transaction**.
-4. Cuando llegue la primera alerta, revisa el importe y la cuenta del gasto registrado. Si no aparece, abre **Transacciones automáticas → Registro de mensajes**. Si ves el SMS, compara su texto con la plantilla. Si el registro está vacío, revisa el remitente y la frase en Atajos.
+4. Cuando llegue la primera alerta, revisa el importe y la cuenta del gasto registrado. Si no aparece, abre **Transacciones automáticas → Mensajes → Mensajes recientes**. Si ves el SMS, compara su texto con la plantilla. Si el registro está vacío, revisa el remitente y la frase en Atajos.
 
 La automatización requiere un mensaje que llegue a la app Mensajes. Si tu banco sólo avisa dentro de su app, puedes registrar el gasto con el widget de Simply Finance.
 

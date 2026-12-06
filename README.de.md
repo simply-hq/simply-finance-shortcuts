@@ -18,11 +18,15 @@ Simply Finance 3.0 für das iPhone kann Beträge mit Dezimalkomma falsch erfasse
 
 ## Die Automation in „Kurzbefehle“ einrichten
 
+Ab iOS 27 erstellst du den Auslöser direkt in einem neuen Kurzbefehl. Füge die Simply-Finance-Aktion **Transaktionstext analysieren** hinzu und übergib ihr die Kurzbefehlseingabe. [Schritte und Bildschirmfoto auf Englisch](README.md#ios-27-and-later).
+
+### iOS 26 und älter
+
 1. Öffne den iCloud-Link oben auf dem iPhone und füge **Add transaction** hinzu.
 2. Öffne in **Kurzbefehle** den Bereich **Automation**, tippe auf **+** und wähle **Nachricht**.
 3. Gib unter **Nachricht enthält** einen kurzen Text ein, der in den Kauf-SMS deiner Bank wiederkehrt. Wähle den Absender, falls er verfügbar ist.
 4. Wähle **Sofort ausführen** und dann **Add transaction**.
 
-Prüfe nach der nächsten passenden SMS den Betrag, die Kategorie und das Konto. Fehlt die Ausgabe, sieh unter **Automatische Transaktionen → Nachrichtenprotokoll** nach. Ist das Protokoll leer, prüfe zuerst den Auslöser in „Kurzbefehle“. Ist die Nachricht im Protokoll, vergleiche sie mit der gespeicherten Regel.
+Prüfe nach der nächsten passenden SMS den Betrag, die Kategorie und das Konto. Fehlt die Ausgabe, sieh unter **Automatische Transaktionen → Nachrichten → Letzte Nachrichten** nach. Ist das Protokoll leer, prüfe zuerst den Auslöser in „Kurzbefehle“. Ist die Nachricht im Protokoll, vergleiche sie mit der gespeicherten Regel.
 
 Welche Stelle könnte ich verständlicher machen? Schreib mir gern, wo du hängen geblieben bist. Wenn du ein Beispiel nennst, verwende bitte eine fiktive SMS. [Feedback geben](https://simplyfinance.app/feedback)

@@ -20,11 +20,15 @@
 
 ## 在「捷徑」設定自動化
 
+iOS 27 及以上版本可直接在新捷徑中設定接收訊息的觸發條件。加入 Simply Finance 的 **Parse Transaction Text** 動作，並把 **Text** 設為 **Shortcut Input**。[查看英文步驟與截圖](README.md#ios-27-and-later)。
+
+### iOS 26 及較早版本
+
 1. 用 iPhone 開啟上方的 iCloud 連結，加入 **Add transaction**。
 2. 開啟「捷徑」的「自動化」，點 **+** 後選擇「訊息」。
 3. 在「訊息包含」填入每則消費簡訊都會出現的字詞。如果選得到銀行的傳送者，也把它設為觸發條件。
 4. 選擇「立即執行」，再選 **Add transaction**。
 
-收到下一則符合條件的訊息後，回到 Simply Finance 檢查金額、分類和帳戶。找不到交易時，打開 **Auto Transactions → Message Log**。如果記錄是空的，先檢查「捷徑」的觸發條件。如果找得到訊息，請查看處理結果並核對已儲存的規則。銀行的消費通知格式可能不同。
+收到下一則符合條件的訊息後，回到 Simply Finance 檢查金額、分類和帳戶。找不到交易時，打開 **Auto Transactions → Messages → Recent Messages**。如果記錄是空的，先檢查「捷徑」的觸發條件。如果找得到訊息，請查看處理結果並核對已儲存的規則。銀行的消費通知格式可能不同。
 
 如果你試用後有建議，歡迎告訴我哪一步還能更好懂。提供範例時，請使用虛構簡訊。 [提供回饋](https://simplyfinance.app/feedback)
