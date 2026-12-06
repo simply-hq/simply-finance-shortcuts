@@ -51,6 +51,18 @@ Use the wording from your own purchase alert. In Simply Finance 3.0 for iPhone, 
 3. Under **Message Contains**, enter words that repeat in your bank’s purchase alerts. Choose the bank as **Sender** if it can be selected.
 4. Choose **Run Immediately**, then select **Add transaction**.
 
-Use a purchase alert you receive in **Messages**. For an alert that only appears inside a bank app, [use Quick Add](quick-add-iphone.md). After the next matching message, check the expense’s amount, category, and account. If it does not appear, open **Auto Transactions → Message Log**. An empty log points to the Shortcuts trigger. If the message is present, compare the result and wording with your saved rule. Supported alert formats vary by bank.
+Use a purchase alert you receive in **Messages**. For an alert that only appears inside a bank app, [use Quick Add](quick-add-iphone.md). Supported alert formats vary by bank.
 
-I’m Jerico, the developer of Simply Finance. If a setup step is unclear, I’d like to hear where you got stuck. Use a fictional alert in any example you share. [Send feedback](https://simplyfinance.app/feedback) · [Simply Finance website](https://simplyfinance.app/) · [Apple’s guide to Message triggers](https://support.apple.com/guide/shortcuts/communication-triggers-apdd711f9dff/ios)
+## Check the Message Log
+
+After the next purchase alert, open **Settings → Manage Money → Auto Transactions → Message Log** and look for that message.
+
+| What you see | What to check |
+| --- | --- |
+| No entry for that message | Check **Sender** and **Message Contains** in the Shortcuts automation. If you set both, the next alert needs to match both. |
+| **Could not parse** | Compare the purchase wording and amount with the rule. Try the alert in **Paste a bank alert** to preview the amount before saving the rule. |
+| **Opened form** | Check whether the amount or account is missing, fill it in, and save it once. |
+| **Saved** | Find the expense in **Recent activity** and check its amount, category, and account. |
+| **Transaction updated** | Simply Finance updated an existing entry. Check that entry before adding it again by hand. |
+
+I’m Jerico, the developer of Simply Finance. If a setup step is unclear, I’d like to hear where you got stuck. Use a fictional alert in any example you share. [Send feedback](https://simplyfinance.app/feedback) · [Simply Finance website](https://simplyfinance.app/)

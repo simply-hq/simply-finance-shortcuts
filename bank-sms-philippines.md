@@ -44,6 +44,16 @@ Kapag tumugma ang alert sa rule pero walang natukoy na card o keyword, gagamitin
 2. Sa **Shortcuts → Automation**, gumawa ng automation gamit ang **Message**. Kung available, piliin ang bank sender. Sa **Message Contains**, ilagay ang paulit-ulit na purchase wording mula sa SMS ng bangko mo.
 3. Piliin ang **Run Immediately**, tapos piliin ang **Add transaction** na shortcut.
 
-I-check ang amount, merchant, at account sa susunod na matching purchase. Kung walang lumabas, buksan ang **Auto Transactions → Message Log**. Kung walang entry sa log, tingnan ang sender at text filter sa Shortcuts. Kung nasa log ang message, ikumpara ang wording sa rule at tingnan kung tama ang account.
+## I-check ang Message Log
 
-May step bang dapat mas malinaw? [Send feedback](https://simplyfinance.app/feedback). Gumamit ng gawa-gawang text kung magse-share ng halimbawa. [Apple’s guide to Message triggers](https://support.apple.com/en-il/guide/shortcuts/apdd711f9dff/ios)
+Pagdating ng susunod na purchase SMS, buksan ang **Settings → Manage Money → Auto Transactions → Message Log**.
+
+| Nakikita mo | Susunod na gagawin |
+| --- | --- |
+| Walang entry para sa SMS | I-check ang **Sender** at **Message Contains** sa Shortcuts. Kung pareho ang naka-set, dapat tugma ang SMS sa dalawa. |
+| **Could not parse** | Ikumpara ang text sa rule. I-paste ulit ang alert sa **Paste a bank alert** at i-check ang amount sa preview. |
+| **Opened form** | Kumpletuhin ang kulang na amount o account sa form, saka i-save nang isang beses. |
+| **Saved** | Hanapin ang gastos sa **Recent activity** at i-check ang amount, category, at account. |
+| **Transaction updated** | Na-update ang dati nang entry. I-check muna iyon bago i-log ulit ang gastos. |
+
+May step bang dapat mas malinaw? [Send feedback](https://simplyfinance.app/feedback). Gumamit ng gawa-gawang text kung magse-share ng halimbawa.

@@ -30,4 +30,4 @@
 
 この手順は「メッセージ」アプリに届くSMSが対象です。通知がカード会社のアプリにだけ届く場合は、Simply Financeのウィジェットから手動で記録できます。通知の文面はカード会社によって異なります。返金・取消・認証コードにも使われる文言は受信条件から外してください。
 
-設定で分かりにくいところがあれば教えてください。文面を共有するときは架空の例を使ってください。 [フィードバックを送る](https://simplyfinance.app/feedback) · [Appleの受信トリガーの説明（英語）](https://support.apple.com/guide/shortcuts/communication-triggers-apdd711f9dff/ios)
+設定で分かりにくいところがあれば教えてください。文面を共有するときは架空の例を使ってください。 [フィードバックを送る](https://simplyfinance.app/feedback) · [メッセージログの確認方法（英語）](README.md#check-the-message-log)

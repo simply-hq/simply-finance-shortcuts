@@ -27,4 +27,4 @@ El resultado esperado es un gasto de **$249.00 MXN** en **Librería Ejemplo**. E
 
 La automatización requiere un mensaje que llegue a la app Mensajes. Si tu banco sólo avisa dentro de su app, puedes registrar el gasto con el widget de Simply Finance.
 
-Soy Jerico, el creador de Simply Finance. Si te atoras con algún paso, cuéntame cuál. Si compartes un ejemplo, usa datos ficticios. [Enviar sugerencias](https://simplyfinance.app/feedback) · [Guía de Atajos de Apple](https://support.apple.com/guide/shortcuts/communication-triggers-apdd711f9dff/ios)
+Soy Jerico, el creador de Simply Finance. Si te atoras con algún paso, cuéntame cuál. Si compartes un ejemplo, usa datos ficticios. [Enviar sugerencias](https://simplyfinance.app/feedback) · [Consultar el registro de mensajes (en inglés)](README.md#check-the-message-log)

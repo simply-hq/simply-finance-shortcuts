@@ -23,4 +23,4 @@ Simply Finance 3.0 for iPhone can misread amounts that use a comma as the decima
 
 Bank SMS formats vary. A notification that appears only inside a payment app does not trigger the **Message** automation. For those purchases or cash, use Quick Add in Simply Finance.
 
-If a step is unclear, tell me which one. Use fictional details in any example you share. [Send feedback](https://simplyfinance.app/feedback) · [Apple’s guide to Message triggers](https://support.apple.com/guide/shortcuts/communication-triggers-apdd711f9dff/ios)
+If a step is unclear, tell me which one. Use fictional details in any example you share. [Send feedback](https://simplyfinance.app/feedback) · [Check the Message Log](README.md#check-the-message-log)
