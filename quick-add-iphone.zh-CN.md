@@ -20,6 +20,12 @@
 2. 输入金额，确认付款账户，再选择分类，例如 **Food**。
 3. 轻点 **Save**，然后在 **Recent activity** 查看这笔支出。
 
-想选好分类就保存？打开 **Settings → Customize → Transaction Entry**，开启 **Tap category to save**。填完必填项后，轻点分类即可保存。在同一页开启 **Account pills**，还可以在表单里直接点选账户。
+想选好分类就保存？打开 **Settings → Screens & Shortcuts → Transaction Entry**，开启 **Tap category to save**。填完必填项后，轻点分类即可保存。在同一页开启 **Account pills**，还可以在表单里直接点选账户。
+
+## 在 App 内记一杯 25 元的咖啡
+
+下面是 iPhone 3.0 版的实际界面。在 App 内轻点右下角 **+**，输入 25 元，开启 **Tap category to save** 后点 **Food** 就能保存。图中使用的是人民币示例账本。
+
+<img src="media/quick-add-coffee-zh-cn.gif" width="360" alt="iPhone 上的 Simply Finance 3.0，输入 25 元并点 Food 分类保存支出。">
 
 如果银行会发来消费短信，也可以查看[银行短信自动记账指南](README.zh-CN.md)。
