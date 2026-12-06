@@ -1,5 +1,7 @@
 # Bayad na ’yung internet? Track a monthly bill on iPhone
 
+[日本語](recurring-bill-iphone.ja.md)
+
 Set up the schedule once. Each time the bill comes due, Simply Finance shows it on Home so you can record the expense after you pay it.
 
 [Get Simply Finance free in the Philippine App Store](https://apps.apple.com/ph/app/simply-finance-budget-tracker/id6757169112?pt=128408632&ct=github_recurring_bill_ph&mt=8).
