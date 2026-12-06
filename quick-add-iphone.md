@@ -27,3 +27,5 @@ To save as soon as you tap **Food**, turn on **Tap category to save** in **Setti
 You can also [dictate an expense from Home](dictate-expense-iphone.md). For purchase alerts that arrive in Messages, see the [Taglish bank SMS setup](bank-sms-philippines.md).
 
 After you log a purchase, [check the day’s spending estimate in Monthly pulse](monthly-pulse-iphone.md).
+
+[Track a GCash cash-in as a transfer](gcash-cash-in-iphone.md).
